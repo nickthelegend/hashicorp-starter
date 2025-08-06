@@ -74,6 +74,7 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
       isLoading: false,
     });
     localStorage.removeItem('user');
+    localStorage.removeItem('googleCredential');
   };
 
   return (

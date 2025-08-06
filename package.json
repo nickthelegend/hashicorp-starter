@@ -12,7 +12,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "server": "node server/twitter-auth.js",
-    "dev:full": "concurrently \"npm run server\" \"npm run dev\""
+    "google-server": "node server/google-auth.js",
+    "dev:full": "concurrently \"npm run server\" \"npm run dev\"",
+    "dev:google": "concurrently \"npm run google-server\" \"npm run dev\""
   },
   "dependencies": {
     "@algorandfoundation/algokit-subscriber": "^3.2.0",

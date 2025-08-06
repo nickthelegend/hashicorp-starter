@@ -54,6 +54,9 @@ export const GoogleLoginModal: React.FC<GoogleLoginModalProps> = ({ isOpen, onCl
       // Decode the JWT token to get user info
       const payload = JSON.parse(atob(response.credential.split('.')[1]));
 
+      // Store credential temporarily for address fetching
+      localStorage.setItem('googleCredential', response.credential);
+
       // Fetch address from backend
       let address = undefined;
       try {
